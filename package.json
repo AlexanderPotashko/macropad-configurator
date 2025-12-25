@@ -1,0 +1,29 @@
+{
+  "name": "macropad-configurator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run setup:dev && tauri dev",
+    "build": "tauri build",
+    "build:quick": "npm run clean-release && tauri build --bundles none && npm run copy-release",
+    "build:installer": "tauri build",
+    "copy-release": "node scripts/copy-release.cjs",
+    "clean-release": "node scripts/clean-release.cjs",
+    "vite": "vite",
+    "vite:build": "vite build",
+    "preview": "vite preview",
+    "setup:dev": "node scripts/dev-setup.js"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^1.5.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-simple-keyboard": "^3.8.141"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "^5.0.8"
+  }
+}

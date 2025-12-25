@@ -1,0 +1,14 @@
+.virtual-keyboard {
+  display: inline-block;
+}
+
+.virtual-keyboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 64px);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.virtual-keyboard-apply {
+  width: 100%;
+}

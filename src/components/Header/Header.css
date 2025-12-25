@@ -1,0 +1,60 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+  height: 60px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.header-tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.header-tab {
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  background: transparent;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.header-tab:hover {
+  background: var(--color-hover);
+  color: var(--text-primary);
+}
+
+.header-tab.active {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-light);
+}
+
+.header-spacer {
+  flex: 1;
+}
+
+.header-profile-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-profile-selector label {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.header-profile-selector select {
+  min-width: 150px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}

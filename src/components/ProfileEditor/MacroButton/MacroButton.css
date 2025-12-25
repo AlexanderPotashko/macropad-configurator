@@ -1,0 +1,40 @@
+.macro-button {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid var(--border-color);
+}
+
+.macro-button-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.macro-button-name {
+  color: var(--text-primary);
+}
+
+.macro-button-meta {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.macro-button.selected {
+  border-color: var(--color-selected);
+  box-shadow: 0 0 8px var(--color-selected-glow);
+}
+
+.macro-button:not(.selected) {
+  background: var(--bg-tertiary);
+}
+
+.macro-button:not(.selected):hover {
+  background: var(--color-hover);
+  border-color: var(--border-light);
+}

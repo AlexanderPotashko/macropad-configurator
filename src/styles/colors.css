@@ -1,0 +1,28 @@
+/* Color variables from button_colors.json */
+:root {
+  /* Button states */
+  --color-ready: rgb(0, 80, 0);
+  --color-active: rgb(60, 30, 0);
+  --color-loop: rgb(0, 0, 80);
+  --color-wait: rgb(80, 80, 0);
+  --color-queued: rgb(60, 0, 60);
+  --color-executing: rgb(0, 60, 60);
+  --color-no-macro: rgb(20, 20, 20);
+  --color-error: rgb(255, 0, 0);
+  
+  /* UI colors */
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #252525;
+  --bg-tertiary: #2f2f2f;
+  --border-color: #3a3a3a;
+  --border-light: #4a4a4a;
+  
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+  --text-muted: #808080;
+  
+  /* Interactive states */
+  --color-hover: #3a3a3a;
+  --color-selected: rgb(0, 100, 200);
+  --color-selected-glow: rgba(0, 100, 200, 0.3);
+}

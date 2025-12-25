@@ -1,0 +1,10 @@
+.macro-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.macro-list-empty {
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--text-muted);
+}

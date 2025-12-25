@@ -1,0 +1,43 @@
+.key-button {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  padding: 4px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.key-button-inner {
+  width: 100%;
+  height: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.key-button-icon {
+  font-size: 24px;
+  font-weight: 200;
+  color: rgba(255, 255, 255, 0.7);
+  user-select: none;
+}
+
+.key-button.selected {
+  border: 2px solid var(--color-selected);
+  box-shadow: 0 0 12px var(--color-selected-glow);
+  padding: 3px;
+}
+
+.key-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.key-button:active {
+  transform: translateY(0);
+}
